@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Kaio Felix de Oliveira — Tech Lead &amp; Software Architect · Java, Spring Boot, Kafka, AWS" src="https://raw.githubusercontent.com/kaiofelixdeoliveira/kaiofelixdeoliveira/main/assets/header.svg" width="100%" />
+<img alt="Kaio Felix de Oliveira — Senior Software Engineer · Java, Spring Boot, Kafka, AWS" src="https://raw.githubusercontent.com/kaiofelixdeoliveira/kaiofelixdeoliveira/main/assets/header.svg" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/kaio-felix-oliveira/">
@@ -16,7 +16,7 @@
 
 </div>
 
-Construo e lidero a construção de **sistemas de backend que precisam ficar de pé**: alto volume, integrações assíncronas e times que mudam ao longo do caminho. Minha régua não é "funcionou na minha máquina" — é entregar software que o próximo time consegue evoluir.
+Engenheiro de software sênior em **sistemas financeiros de missão crítica**. Construo e lidero a construção de backends que precisam ficar de pé: alto volume, integrações assíncronas e times que mudam ao longo do caminho. Minha régua não é "funcionou na minha máquina" — é entregar software que o próximo time consegue evoluir.
 
 <table>
   <tr>
@@ -32,7 +32,7 @@ Construo e lidero a construção de **sistemas de backend que precisam ficar de 
   <tr>
     <td width="50%" valign="top">
       <h3>🚀 Entrega previsível</h3>
-      Pipelines de CI/CD no Azure DevOps tiram o deploy do caminho crítico do time — menos "sexta-feira de subida", mais rotina.
+      Microsserviços em Kubernetes com entrega contínua via Argo CD (GitOps) e pipelines de CI/CD: menos "sexta-feira de subida", mais rotina.
     </td>
     <td width="50%" valign="top">
       <h3>🤝 Time mais forte do que quando cheguei</h3>
@@ -83,7 +83,8 @@ flowchart LR
 | --- | --- |
 | **Backend** | <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> |
 | **Mensageria** | <img alt="Apache Kafka" src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" /> <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" /> <img alt="REST e SOAP" src="https://img.shields.io/badge/REST%20%26%20SOAP-6E4AFF?style=flat-square&logo=swagger&logoColor=white" /> |
-| **Cloud & DevOps** | <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> |
+| **Cloud & DevOps** | <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" /> <img alt="Argo CD" src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=flat-square&logo=argo&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img alt="Terraform" src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" /> <img alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" /> |
+| **Observabilidade** | <img alt="Datadog" src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" /> <img alt="Splunk" src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" /> <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" /> <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" /> |
 | **Dados** | <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> |
 | **Front & Mobile** | <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" /> <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> |
 
@@ -93,15 +94,16 @@ flowchart LR
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| [**clean-architeture-album**](https://github.com/kaiofelixdeoliveira/clean-architeture-album) ⭐ 11 | Referência prática de Clean Architecture em Java — separação de camadas, casos de uso e inversão de dependência. Meu repositório mais estrelado. | `Java` `Spring Boot` |
+| [**financial-ai**](https://github.com/kaiofelixdeoliveira/financial-ai) 🆕 | Agente de análise de crédito com IA: API, worker assíncrono com padrão outbox, revisão humana das propostas e infraestrutura na AWS como código, com deploy via OIDC. | `Python` `FastAPI` `Amazon Bedrock` `Terraform` `AWS ECS` |
+| [**finoffer**](https://github.com/kaiofelixdeoliveira/finoffer) 🆕 | Laboratório de arquitetura de uma plataforma fictícia de ofertas financeiras: PRD, ADRs, RFCs e diagramas antes do código. MVP em definição. | `Python` `FastAPI` `LangGraph` `AWS` |
+| [**clean-architeture-album**](https://github.com/kaiofelixdeoliveira/clean-architeture-album) ⭐ 10 | Referência prática de Clean Architecture em Java — separação de camadas, casos de uso e inversão de dependência. Meu repositório mais estrelado. | `Java` `Spring Boot` |
 | [**kafka-producer**](https://github.com/kaiofelixdeoliveira/kafka-producer) · [**kafka-consumer**](https://github.com/kaiofelixdeoliveira/kafka-consumer) | Base de comunicação assíncrona com Apache Kafka: publicação e consumo de eventos prontos para reuso. | `Java` `Kafka` |
 | [**rabbitmq-producer**](https://github.com/kaiofelixdeoliveira/rabbitmq-producer) · [**rabbitmq-consumer**](https://github.com/kaiofelixdeoliveira/rabbitmq-consumer) | Mesma ideia sobre AMQP: filas, consumidores e resiliência de mensagens com RabbitMQ. | `Java` `RabbitMQ` |
 | [**azure-devops-pipeline**](https://github.com/kaiofelixdeoliveira/azure-devops-pipeline) | Pipeline de CI/CD no Azure DevOps para aplicações Java — build, testes e deploy automatizados. | `Azure DevOps` `Java` |
 | [**projeto-contas**](https://github.com/kaiofelixdeoliveira/projeto-contas) | API de operações bancárias: consulta de saldo e transferência entre contas. | `Java` `Spring Boot` |
-| [**stream-video-api**](https://github.com/kaiofelixdeoliveira/stream-video-api) · [**stream-video-app**](https://github.com/kaiofelixdeoliveira/stream-video-app) | API de streaming de vídeo com aplicativo mobile consumindo o serviço. | `Java` `Flutter` |
 | [**starter-webservice-soap**](https://github.com/kaiofelixdeoliveira/starter-webservice-soap) | Ponto de partida para integração com web services SOAP — útil em cenários de legado. | `Java` `SOAP` |
 
-> 🔭 **No que estou trabalhando agora:** um ecossistema de saúde e nutrição — API, aplicativo mobile e painel web para profissionais — com apoio de IA no acompanhamento do paciente. Domínio com regras de verdade, múltiplos clientes sobre o mesmo núcleo e dados que precisam estar certos, não só disponíveis.
+> 🔭 **No que estou trabalhando agora:** o **MetaHealth AI**, um ecossistema de saúde e nutrição para doenças metabólicas raras — app em Flutter, painel web para nutricionistas e backend serverless na AWS (Lambda, DynamoDB, Cognito) — com apoio de IA no acompanhamento do paciente. Projeto da pós em Data Science & IA na FIAP; o código é privado. Domínio com regras de verdade, múltiplos clientes sobre o mesmo núcleo e dados que precisam estar certos, não só disponíveis.
 
 ---
 
@@ -129,7 +131,7 @@ flowchart LR
 
 ## 🤝 Vamos conversar
 
-Aberto a trocas sobre **arquitetura de software, sistemas event-driven e liderança técnica** — e a oportunidades onde esses temas estejam no centro.
+Aberto a trocas sobre **arquitetura de software, sistemas event-driven, plataforma e IA aplicada**.
 
 <div align="center">
 
@@ -145,20 +147,20 @@ Aberto a trocas sobre **arquitetura de software, sistemas event-driven e lideran
 
 <br/>
 
-I build — and lead the building of — **backend systems that have to stay up**: high volume, asynchronous integrations, and teams that change along the way. My bar isn't "works on my machine"; it's shipping software the next team can actually evolve.
+Senior software engineer in **mission-critical financial systems**. I build — and lead the building of — **backend systems that have to stay up**: high volume, asynchronous integrations, and teams that change along the way. My bar isn't "works on my machine"; it's shipping software the next team can actually evolve.
 
 - 🏗️ **Architecture that supports the business** — Java/Spring Boot services on Clean Architecture, keeping domain and infrastructure apart, so swapping a database, a queue or a provider doesn't become a six-month project.
 - 🔄 **Integrations that don't take the system down** — asynchronous messaging with Kafka and RabbitMQ: when a service fails, the queue absorbs it instead of the customer seeing an error.
-- 🚀 **Predictable delivery** — CI/CD pipelines on Azure DevOps keep deployment off the team's critical path.
+- 🚀 **Predictable delivery** — microservices on Kubernetes with GitOps delivery through Argo CD and CI/CD pipelines.
 - 🤝 **A stronger team than I found** — documented trade-offs, code review as part of delivery, and mentoring for junior developers.
 
 **How I build:** the domain doesn't know the framework · an event is a contract · idempotency is not optional in a queue consumer · legacy gets isolated, not cursed at · tests are executable documentation.
 
-**Stack:** `Java` · `Spring Boot` · `Node.js` · `Python` · `Kafka` · `RabbitMQ` · `REST & SOAP` · `AWS` · `Azure DevOps` · `PostgreSQL` · `MySQL` · `MongoDB` · `TypeScript` · `React` · `Angular` · `Flutter`
+**Stack:** `Java` · `Spring Boot` · `Node.js` · `Python` · `Kafka` · `RabbitMQ` · `REST & SOAP` · `AWS` · `Kubernetes` · `Argo CD` · `Docker` · `Terraform` · `Datadog` · `Azure DevOps` · `PostgreSQL` · `MySQL` · `MongoDB` · `TypeScript` · `React` · `Angular` · `Flutter`
 
-**Featured projects:** [`clean-architeture-album`](https://github.com/kaiofelixdeoliveira/clean-architeture-album) (Clean Architecture reference, my most starred repo) · [`kafka-producer`](https://github.com/kaiofelixdeoliveira/kafka-producer) / [`kafka-consumer`](https://github.com/kaiofelixdeoliveira/kafka-consumer) · [`rabbitmq-producer`](https://github.com/kaiofelixdeoliveira/rabbitmq-producer) / [`rabbitmq-consumer`](https://github.com/kaiofelixdeoliveira/rabbitmq-consumer) · [`azure-devops-pipeline`](https://github.com/kaiofelixdeoliveira/azure-devops-pipeline) · [`projeto-contas`](https://github.com/kaiofelixdeoliveira/projeto-contas) · [`starter-webservice-soap`](https://github.com/kaiofelixdeoliveira/starter-webservice-soap)
+**Featured projects:** [`financial-ai`](https://github.com/kaiofelixdeoliveira/financial-ai) (AI credit-analysis agent on AWS) · [`finoffer`](https://github.com/kaiofelixdeoliveira/finoffer) (architecture lab: PRD, ADRs, RFCs) · [`clean-architeture-album`](https://github.com/kaiofelixdeoliveira/clean-architeture-album) (Clean Architecture reference, my most starred repo) · [`kafka-producer`](https://github.com/kaiofelixdeoliveira/kafka-producer) / [`kafka-consumer`](https://github.com/kaiofelixdeoliveira/kafka-consumer) · [`rabbitmq-producer`](https://github.com/kaiofelixdeoliveira/rabbitmq-producer) / [`rabbitmq-consumer`](https://github.com/kaiofelixdeoliveira/rabbitmq-consumer) · [`azure-devops-pipeline`](https://github.com/kaiofelixdeoliveira/azure-devops-pipeline) · [`projeto-contas`](https://github.com/kaiofelixdeoliveira/projeto-contas) · [`starter-webservice-soap`](https://github.com/kaiofelixdeoliveira/starter-webservice-soap)
 
-> 🔭 **Currently:** building a health and nutrition ecosystem (API, mobile app and web dashboard for professionals), using AI to support patient follow-up.
+> 🔭 **Currently:** building **MetaHealth AI**, a health and nutrition ecosystem for rare metabolic diseases (Flutter app, web dashboard for dietitians, AWS serverless backend), using AI to support patient follow-up. Code is private.
 
 Let's talk: [LinkedIn](https://www.linkedin.com/in/kaio-felix-oliveira/) · [kaio.felix.oliveira.mail@gmail.com](mailto:kaio.felix.oliveira.mail@gmail.com)
 
