@@ -42,13 +42,11 @@ Engenheiro de software sênior com **mais de 10 anos em sistemas financeiros de 
 
 ## 📌 Projetos em destaque
 
-| Projeto | O que mostra | Stack |
-| --- | --- | --- |
-| [**financial-ai**](https://github.com/kaiofelixdeoliveira/financial-ai) 🆕 | Agente de análise de crédito com IA: API, worker assíncrono com padrão outbox, revisão humana das propostas e infraestrutura na AWS como código, com deploy via OIDC. | `Python` `FastAPI` `Amazon Bedrock` `Terraform` `AWS ECS` |
-| [**finoffer**](https://github.com/kaiofelixdeoliveira/finoffer) 🆕 | Laboratório de arquitetura de uma plataforma fictícia de ofertas financeiras: PRD, ADRs e RFCs antes do código. | `Python` `FastAPI` `LangGraph` `AWS` |
-| [**clean-architeture-album**](https://github.com/kaiofelixdeoliveira/clean-architeture-album) ⭐ 10 | Referência de Clean Architecture em Java: camadas, casos de uso e inversão de dependência. Meu repositório mais estrelado. | `Java` `Spring Boot` |
-| [**projeto-contas**](https://github.com/kaiofelixdeoliveira/projeto-contas) | API de saldo e transferência entre contas, com circuit breaker e retry (Resilience4j) e desenho da solução na AWS. | `Java` `Spring Boot` `Resilience4j` |
-| [**projeto-pos-graduacao**](https://github.com/kaiofelixdeoliveira/projeto-pos-graduacao) | Projeto arquitetural de mensageria com microsserviços do MBA na PUC Minas: requisitos, diagramas, custos e prova de conceito. | `Java` `Spring Boot` `Mensageria` |
+- **[financial-ai](https://github.com/kaiofelixdeoliveira/financial-ai)** 🆕: agente de análise de crédito com IA, com API, worker assíncrono com padrão outbox, revisão humana das propostas e infraestrutura na AWS como código, com deploy via OIDC.<br>`Python` `FastAPI` `Amazon Bedrock` `Terraform` `AWS ECS`
+- **[finoffer](https://github.com/kaiofelixdeoliveira/finoffer)** 🆕: laboratório de arquitetura de uma plataforma fictícia de ofertas financeiras, com PRD, ADRs e RFCs antes do código.<br>`Python` `FastAPI` `LangGraph` `AWS`
+- **[clean-architeture-album](https://github.com/kaiofelixdeoliveira/clean-architeture-album)** ⭐ 10: referência de Clean Architecture em Java, com camadas, casos de uso e inversão de dependência. Meu repositório mais estrelado.<br>`Java` `Spring Boot`
+- **[projeto-contas](https://github.com/kaiofelixdeoliveira/projeto-contas)**: API de saldo e transferência entre contas, com circuit breaker e retry (Resilience4j) e desenho da solução na AWS.<br>`Java` `Spring Boot` `Resilience4j`
+- **[projeto-pos-graduacao](https://github.com/kaiofelixdeoliveira/projeto-pos-graduacao)**: projeto arquitetural de mensageria com microsserviços do MBA na PUC Minas, com requisitos, diagramas, custos e prova de conceito.<br>`Java` `Spring Boot` `Mensageria`
 
 Também no GitHub: [`kafka-producer`](https://github.com/kaiofelixdeoliveira/kafka-producer) · [`kafka-consumer`](https://github.com/kaiofelixdeoliveira/kafka-consumer) · [`rabbitmq-producer`](https://github.com/kaiofelixdeoliveira/rabbitmq-producer) · [`rabbitmq-consumer`](https://github.com/kaiofelixdeoliveira/rabbitmq-consumer) · [`starter-webservice-soap`](https://github.com/kaiofelixdeoliveira/starter-webservice-soap) · [`azure-devops-pipeline`](https://github.com/kaiofelixdeoliveira/azure-devops-pipeline)
 
